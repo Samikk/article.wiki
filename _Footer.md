@@ -1,0 +1,1 @@
+A simple way to make sure every word counts is to break up paragraphs [buy youtube views](https://zeru.com/buy-youtube-views) into bite-sized pieces so viewers don’t get bored reading. After all, they’re on YouTube to watch videos, not read essays.
